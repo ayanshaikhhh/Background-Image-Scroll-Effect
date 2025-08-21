@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.bg-image{
+    width: 100%;
+    height: 100vh;
+    background-image: url("../img/img1.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-size: 160%;
+    background-attachment: fixed;  /* background-attachment: fixed; CSS property ka matlab hai ki background image scroll nahi hoti—wo page ke sath "fixed" rehti hai. Yani jab aap page ko scroll karte hain, background image wahi ki wahi rehti hai, sirf content move hota hai. */
+}
+
+
+.container{
+    padding: 100px;
+}
+
+
+h1{
+    font-size: 50px;
+}
+
+
+p{
+    color: gray;
+    line-height: 35px;
+    font-size: 20px;
+    text-align: justify;
+}
+
+
+@media (max-width: 500px) {
+    .container {
+        padding: 10px;
+    }
+
+    .bg-image {
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+}
+
+
